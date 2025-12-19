@@ -1,0 +1,2 @@
+# pruebaTecnicaFrontend
+Gestión de personas
